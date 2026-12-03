@@ -1,156 +1,174 @@
 {
   "kind": "fafa-project-v4",
   "title": "Trileçe au caramel",
-  "ingredients": "GÉNOISE (quantités lisibles sur la source) : 4 œufs ; 150 g de sucre ; 150 g de farine ; 1 sachet de levure chimique.\nCARAMEL (quantités lisibles sur la source) : 200 g de sucre ; 70 ml d'eau ; 50 g de beurre (82 % MG minimum) ; 200 ml de crème entière (30 % MG minimum).\nIMBIBAGE : lait concentré sucré probable, crème entière visible, lait à confirmer. Quantités non lisibles. COUCHE BLANCHE ET DÉCOR : préparation blanche visible, composition et quantité à confirmer. Ne pas inventer ni publier les fiches définitives avant validation.",
-  "continuity": "Cuisine Fafa validée : plaque gaz inox exactement 4 feux encastrée à gauche près de la fenêtre, four intégré dessous, espace de préparation en bois clair à droite, crédence marbre clair, forte luminosité naturelle. Mains uniquement, aucun visage ni buste, pas de manches longues, pas de musique. Deux moules aluminium rectangulaires visibles dans la référence ; pour la quantité de pâte indiquée, choisir deux moules adaptés sans supposer un double dosage. Même saladier transparent, fouet, maryse, pichet transparent, fourchette, poêle inox à fond épais pour tout le caramel et spatule. Laisser refroidir génoise et caramel avant assemblage ; pas de cuisson instantanée. Aucun légume ni appareil inutile. Logo officiel fourni à ajouter en haut à gauche, ne pas le générer.",
+  "ingredients": "GÉNOISE : 4 œufs ; 150 g de sucre ; 150 g de farine tamisée ; 1 sachet de levure chimique ; un peu de beurre pour le moule.\nCHANTILLY : 1 sachet de chantilly sucrée en poudre ; 150 ml de lait. Battre puis réserver au frais.\nCARAMEL : 200 g de sucre ; 70 ml d'eau ; 50 g de beurre (82 % MG minimum) ; 200 ml de crème liquide entière (30 % MG minimum).\nIMBIBAGE : ½ pot de lait concentré (type et poids du pot non précisés) ; lait et crème liquide, davantage de crème que de lait. Environ 1 L mentionné oralement, mais volume exact et répartition non confirmés. Ne pas inventer.\nDÉCOR : un peu de chantilly réservée, diluée dans un peu de lait ; sac de congélation et cure-dent.",
+  "continuity": "Référence cuisine officielle actualisée 1000031510.png : plaque gaz inox quatre feux à gauche, près de la fenêtre, à sa taille exacte et au ras du bord avant du plan de travail, four encastré directement dessous. NE PAS déplacer, réduire ni mettre la plaque en retrait. Rien devant la plaque ; toutes les préparations hors cuisson sur le grand plan de travail à droite. Conserver bois clair, marbre blanc veiné, meubles blancs, forte luminosité. Mains uniquement, pas de visage, de bras ni de buste. Même saladier transparent, petit bol à jaunes, batteur électrique blanc, tamis, maryse, moule rectangulaire en verre conforme à l'accroche retenue, pichet, fourchette, même poêle inox pour le caramel. La source montre deux génoises, mais ne précise pas le nombre de fournées : storyboard Fafa centré sur une préparation de quatre œufs et un moule cohérent, ne pas doubler les quantités. Logo original 1000031326.png en haut à gauche, en superposition, jamais redessiné. Images séparées 9:16 1080×1920, sons culinaires naturels, aucune musique, aucun texte sauf fiches, pas de chronomètre. Respecter les ellipses de refroidissement et de cuisson.",
   "references": [],
   "checked": {},
   "scenes": [
     {
       "label": "Accroche",
-      "action": "Part de Trileçe terminée soulevée doucement avec une spatule, mie humide, fine couche blanche et caramel ambré décoré. Aucun texte.",
-      "duration": 3,
+      "action": "Part de Trileçe soulevée sur une spatule au-dessus du moule rectangulaire en verre posé à droite de la plaque. Mie imbibée, crème blanche, caramel marbré. Aucun liquide stagnant dans le plat.",
+      "duration": 2,
       "ref": null
     },
     {
-      "label": "Fiche ingrédients — brouillon",
-      "action": "Fond blanc pur, logo officiel en haut à gauche, photos des ingrédients avec les quantités confirmées de génoise et caramel. Afficher explicitement « imbibage et crème : quantités à confirmer » dans le brouillon uniquement. Ne pas publier cette fiche incomplète.",
-      "duration": 5,
+      "label": "Fiche ingrédients — actualisée",
+      "action": "Fiche blanche, photos des ingrédients, logo PNG original. Reprendre toutes les quantités confirmées dans ingredients ; distinguer la mention orale imprécise pour l'imbibage. Pas de cadres, pas de dosage inventé.",
+      "duration": 6,
       "ref": null
     },
     {
       "label": "Séparer les œufs",
-      "action": "Séparer les blancs et jaunes des quatre œufs dans deux récipients, sans coquille dans le saladier.",
+      "action": "Trois jaunes dans le petit bol, quatrième jaune dans la coquille. Les quatre blancs sont recueillis dans le grand saladier. Déposer le quatrième jaune dans le petit bol. Aucun œuf supplémentaire.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Sucre et blancs",
+      "action": "Verser progressivement 150 g de sucre dans les quatre blancs en fouettant au batteur électrique blanc. Quatre jaunes réservés.",
       "duration": 3,
       "ref": null
     },
     {
-      "label": "Monter les blancs",
-      "action": "Fouetter les blancs et incorporer progressivement les 150 g de sucre. Montrer une meringue ferme dans le même saladier, par coupe entre deux états, sans transformation magique.",
-      "duration": 3,
+      "label": "Bec de meringue",
+      "action": "Soulever le batteur arrêté : la meringue blanche forme un bec ferme. Ne pas changer le saladier.",
+      "duration": 2,
       "ref": null
     },
     {
-      "label": "Incorporer les jaunes",
-      "action": "Ajouter les jaunes réservés et mélanger délicatement à la maryse sans faire retomber la meringue.",
+      "label": "Ajouter les jaunes",
+      "action": "Verser les quatre jaunes réservés dans la meringue puis battre à nouveau brièvement. Le petit bol est désormais vide.",
       "duration": 3,
       "ref": null
     },
     {
       "label": "Farine et levure",
-      "action": "Tamiser 150 g de farine et un sachet de levure chimique au-dessus du saladier.",
+      "action": "Tamiser 150 g de farine et un sachet de levure chimique au-dessus de la préparation.",
       "duration": 3,
       "ref": null
     },
     {
-      "label": "Mélange délicat",
-      "action": "Incorporer les poudres à la maryse avec un geste enveloppant. Pâte aérée et homogène.",
+      "label": "Mélanger à la maryse",
+      "action": "Incorporer doucement les poudres à la maryse. Pâte aérée, souple et homogène. Ne plus utiliser le batteur.",
       "duration": 3,
       "ref": null
     },
     {
-      "label": "Remplir les moules",
-      "action": "Répartir la pâte de cette seule préparation dans les deux moules aluminium rectangulaires adaptés.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Cuisson au four",
-      "action": "Avec des protections thermiques, placer les moules dans le four encastré. Coupe temporelle au résultat légèrement doré. Source : 160–180 °C, 20–30 min ; laisser refroidir.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Sucre et eau",
-      "action": "Dans la même poêle inox sur la plaque gaz, verser 200 g de sucre et 70 ml d'eau ; feu doux.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Caramel ambré",
-      "action": "Montrer le sirop puis, après ellipse, le caramel de couleur ambrée. Aucun changement de récipient.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Ajouter le beurre",
-      "action": "Hors du feu, ajouter avec précaution 50 g de beurre 82 % MG minimum et mélanger, mains à distance des projections.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Ajouter la crème",
-      "action": "Hors du feu verser progressivement 200 ml de crème entière tiédie (30 % MG minimum), puis remettre à feu doux. Ellipse vers l'épaississement après 10–15 min.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Refroidir le caramel",
-      "action": "Transvaser le caramel dans un bol adapté à la chaleur. Après refroidissement initial, placer au frais 30 min à 1 h et remuer de temps en temps. Montrer une ellipse, pas un refroidissement instantané.",
+      "label": "Beurrer le moule",
+      "action": "Beurrer le moule rectangulaire vide en verre sur le plan de travail à droite.",
       "duration": 2,
       "ref": null
     },
     {
-      "label": "Imbibage — à confirmer",
-      "action": "Préparer le mélange laitier dans un pichet transparent comme dans les captures. Produits et quantités à confirmer avant génération ; ne pas inventer d'emballage ni de dosage.",
+      "label": "Verser la génoise",
+      "action": "Verser la pâte dans le même moule beurré.",
       "duration": 3,
-      "ref": "0:51–0:53"
+      "ref": null
+    },
+    {
+      "label": "Enfourner",
+      "action": "Mettre le moule dans le four encastré à 160 °C. Cuisson 20–30 min d'après les captures, surveiller la coloration.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Préparer la chantilly",
+      "action": "Dans un saladier propre, verser un sachet de chantilly sucrée en poudre et 150 ml de lait.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Fouetter la chantilly",
+      "action": "Battre jusqu'à obtenir une chantilly ferme. Réserver au frais, avec une petite partie destinée au décor.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Démarrer le caramel",
+      "action": "Dans la même poêle inox, sur la plaque gaz à gauche, verser 200 g de sucre puis 70 ml d'eau. Feu doux. Laisser colorer sans remuer.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Mélange aux trois laits",
+      "action": "Dans un pichet transparent, verser un demi-pot de lait concentré puis lait et crème, davantage de crème que de lait. Ne pas afficher de graduations ni inventer de proportions.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Génoise cuite",
+      "action": "Après ellipse, sortir la génoise légèrement dorée et moelleuse du four avec des maniques. Poser sur le plan à droite, laisser refroidir.",
+      "duration": 2,
+      "ref": null
     },
     {
       "label": "Piquer la génoise",
-      "action": "Piquer doucement les deux génoises refroidies avec une fourchette.",
-      "duration": 3,
-      "ref": null
-    },
-    {
-      "label": "Verser le mélange laitier",
-      "action": "Verser progressivement le mélange laitier sur les génoises piquées ; absorption réaliste. Quantités à confirmer avant génération.",
-      "duration": 4,
-      "ref": null
-    },
-    {
-      "label": "Couche blanche — à confirmer",
-      "action": "Déposer la préparation blanche observée sur la génoise imbibée. Composition et quantité à confirmer avant génération.",
-      "duration": 3,
-      "ref": "1:39"
-    },
-    {
-      "label": "Lisser la crème",
-      "action": "Étaler la couche blanche uniformément à la spatule sur les deux moules, sans changer de texture.",
+      "action": "Piquer la génoise refroidie à la fourchette.",
       "duration": 2,
       "ref": null
     },
     {
-      "label": "Napper de caramel",
-      "action": "Verser le caramel refroidi sur la couche blanche, et étaler sans mélanger les couches.",
+      "label": "Imbiber",
+      "action": "Verser généreusement le mélange laitier et laisser absorber. Réserver au frais. Aucune flaque dans le dessert final.",
       "duration": 3,
       "ref": null
     },
     {
-      "label": "Tracer les lignes",
-      "action": "Tracer de fines lignes blanches parallèles sur le caramel, avec la préparation de décoration à confirmer.",
+      "label": "Surveiller le caramel",
+      "action": "Après ellipse, le sirop devient ambré. Feu doux, surveiller sans remuer. Ne pas laisser brûler.",
       "duration": 2,
       "ref": null
     },
     {
-      "label": "Motif final",
-      "action": "Passer une pointe propre perpendiculairement aux lignes en alternant les sens ; motif marbré naturel semblable au résultat observé.",
-      "duration": 3,
-      "ref": "2:24"
-    },
-    {
-      "label": "Découpe et dégustation",
-      "action": "Après prise au frais, découper une part et la soulever ; montrer les couches et la mie imbibée. Pas de visage.",
+      "label": "Ajouter beurre et crème",
+      "action": "Retirer la poêle du feu, ajouter prudemment 50 g de beurre puis progressivement 200 ml de crème entière tiédie, attention aux projections.",
       "duration": 3,
       "ref": null
     },
     {
-      "label": "Fiche recette finale — brouillon",
-      "action": "Fond blanc, logo officiel fourni, étapes courtes : génoise, cuisson 160–180 °C 20–30 min, imbibage, crème, caramel, décor. Indiquer clairement les informations non confirmées dans le brouillon. Ne pas publier avant validation.",
+      "label": "Épaissir le caramel",
+      "action": "Remettre à feu doux et laisser épaissir ; ellipse temporelle, sans changement de poêle.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Étaler la chantilly",
+      "action": "Étaler la chantilly froide sur la génoise imbibée et remettre au frais.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Laisser tiédir le caramel",
+      "action": "Transvaser le caramel dans un récipient résistant à la chaleur ; ellipse d'au moins une heure, jusqu'à texture nappante tiède et non brûlante.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Napper",
+      "action": "Couler le caramel suffisamment refroidi sur la chantilly froide, en préservant les couches.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Décorer",
+      "action": "Diluer une petite quantité de chantilly réservée dans un peu de lait ; utiliser un sac de congélation au coin coupé pour tracer les lignes, puis tirer le motif au cure-dent. Réserver au frais.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Résultat et découpe",
+      "action": "Montrer le dessert refroidi, découper et soulever une part. Mie humide sans liquide libre.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Fiche finale",
+      "action": "Fond blanc, logo original, étapes synthétiques et quantités vérifiées. Imbibage : préciser que la répartition des laits reste non confirmée.",
       "duration": 5,
       "ref": null
     }
   ],
-  "source_note": "Captures fournies par l'utilisatrice. MP4 source non lisible par l'outil d'analyse dans cette session. Découpage proposé, pas une analyse exhaustive de la vidéo. Aucune image ni vidéo du tiers incluse. Quantités imbibage et couche blanche à confirmer.",
-  "status": "brouillon à valider"
+  "source_note": "Dictée de la recette par l'utilisatrice et captures précédentes : ordre de préparation, chantilly sucrée et 150 ml lait, demi-pot lait concentré, crème majoritaire, caramel et décoration confirmés. Volume d'imbibage ambigu ; une génoise Fafa pour quatre œufs (nombre de fournées de la source non déterminé).",
+  "status": "recette corrigée ; proportions d'imbibage à préciser"
 }
