@@ -1,0 +1,23 @@
+# Atelier Fafa-CutForge
+Configuration complémentaire de CutForge et atelier FFmpeg indépendant pour les vidéos verticales. Le code est public ; les vidéos, clés et ports restent privés.
+
+## Avant tout lancement
+Sur GitHub Billing & licensing > Budgets and alerts, vérifier le quota inclus et le blocage des dépenses Codespaces à 0. Si non vérifiable, ne pas démarrer. Ne pas ajouter de moyen de paiement ni de clé API. La configuration n'est pas un blocage de facturation.
+
+Dans Codespaces, choisir la configuration Fafa CutForge CPU et la machine à 2 cœurs. Conserver le port 8000 privé. Une fois le budget réellement vérifié, ouvrir le terminal :
+```bash
+cd /workspaces/Recettes-de-fafa/fafa-cutforge
+bash install.sh --budget-verifie
+python3 interface_fafa.py --budget-verifie
+```
+Le premier script installe le moteur CutForge dans ~/fafa-workspace, le second lance le montage FFmpeg indépendant. Le lien privé et son code de session sont affichés dans le terminal. Ouvrir ce lien sur le smartphone. Aucun service externe pour l'interface.
+
+On peut lancer uniquement l'interface FFmpeg, sans installer CutForge, si Python 3, FFmpeg et ffprobe sont présents.
+Import des clips/images, ordre, début, durée, son original ou coupé, aperçu 360p, export 1080 x 1920 MP4. Cible 65–75 secondes. Les médias et exports temporaires ne doivent jamais être commités. Télécharger avant fermeture, puis arrêter Codespaces. Le serveur ne génère pas de clips, ne reconnaît pas les gestes et n'incruste pas automatiquement le logo ; les fiches et le logo doivent être préparés dans les médias.
+
+Montage CLI : copier manifest-exemple.json en manifest.json et adapter les chemins/durées, puis
+```bash
+python3 montage_fafa.py manifest.json exports/apercu.mp4 --preview
+python3 montage_fafa.py manifest.json exports/final.mp4
+```
+Source CutForge : https://github.com/indranilbanerjee/cutforge (MIT). Installation et exécution distante à vérifier après contrôle du budget.

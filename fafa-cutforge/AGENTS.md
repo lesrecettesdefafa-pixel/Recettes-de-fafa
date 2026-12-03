@@ -1,0 +1,7 @@
+# Les recettes de Fafa — consignes de production
+- Format 9:16, 1080 x 1920, 30 fps, MP4 H.264/AAC ; cible 65–75 s, plus de 60 s.
+- Accroche visuelle 2–3 s, fiche ingrédients blanche avec photos et quantités, étapes dans l'ordre réel, fiche recette finale. Logo doré officiel en haut à gauche, ne jamais le réinventer.
+- Cuisine fixe : gazinière inox quatre feux à gauche près de la fenêtre, plan de travail bois clair, crédence marbre clair, Cosori 10 L contre le mur uniquement si utile. Mains uniquement, pas de visage, pas de manches longues. Ustensiles et quantités constants.
+- Gestes naturels, textures irrégulières, cuisson progressive, ne jamais inventer un ingrédient ou une étape. Pas de musique, pas de timer ni horodatage. Conserver les sons réels. Voix française facultative uniquement si fournie ou autorisée ; synchroniser à l'action. Pas de porc ni alcool.
+- Préparer un tableau de correspondance des clips/scènes avant montage. Si l'ordre est ambigu ou une scène manque, le signaler : ne pas deviner. Vérifier la durée, la résolution, le son, les coupes, la continuité et la présence du logo avant livraison. Ne pas publier automatiquement.
+- Budget supplémentaire zéro. Ne jamais utiliser --go, de clé API payante, de service de génération payant ou de machine hors quota. Vérifier le blocage de dépenses Codespaces AVANT démarrage. Ne jamais écraser les originaux. Conserver les médias hors Git.

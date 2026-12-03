@@ -1,0 +1,11 @@
+clips/
+exports/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.env*
+API_Keys.txt
+node_modules/
+.venv/
+__pycache__/
