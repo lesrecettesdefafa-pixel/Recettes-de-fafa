@@ -8,6 +8,7 @@ Dans Codespaces, choisir la configuration Fafa CutForge CPU et la machine à 2 c
 ```bash
 cd /workspaces/Recettes-de-fafa/fafa-cutforge
 bash install.sh --budget-verifie
+python3 test_montage.py
 python3 interface_fafa.py --budget-verifie
 ```
 Le premier script installe le moteur CutForge dans ~/fafa-workspace, le second lance le montage FFmpeg indépendant. Le lien privé et son code de session sont affichés dans le terminal. Ouvrir ce lien sur le smartphone. Aucun service externe pour l'interface.
@@ -21,3 +22,5 @@ python3 montage_fafa.py manifest.json exports/apercu.mp4 --preview
 python3 montage_fafa.py manifest.json exports/final.mp4
 ```
 Source CutForge : https://github.com/indranilbanerjee/cutforge (MIT). Installation et exécution distante à vérifier après contrôle du budget.
+
+La source CutForge est figée au commit `2776442fd048ff65dd5edddc2a620209cdca6ee3` pour éviter les mises à jour imprévues. Le test FFmpeg utilise uniquement des médias synthétiques et vérifie les résolutions, les codecs, la durée et le décodage. Il ne valide pas à lui seul l’installation de CutForge ni la qualité visuelle d’une recette.
