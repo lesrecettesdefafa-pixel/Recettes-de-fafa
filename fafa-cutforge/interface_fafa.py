@@ -24,6 +24,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         u=urllib.parse.urlsplit(self.path);q=urllib.parse.parse_qs(u.query)
         if u.path=='/': return self.respond(200,(ROOT/'interface.html').read_bytes(),'text/html; charset=utf-8')
+        if u.path=='/inspiration': return self.respond(200,(ROOT/'inspiration.html').read_bytes(),'text/html; charset=utf-8')
         if not self.auth(q): return
         if re.fullmatch(r'/job/[a-f0-9]{32}',u.path):
             job=JOBS.get(u.path.split('/')[-1])
