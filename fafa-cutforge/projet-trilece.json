@@ -1,0 +1,156 @@
+{
+  "kind": "fafa-project-v4",
+  "title": "Trileçe au caramel",
+  "ingredients": "GÉNOISE (quantités lisibles sur la source) : 4 œufs ; 150 g de sucre ; 150 g de farine ; 1 sachet de levure chimique.\nCARAMEL (quantités lisibles sur la source) : 200 g de sucre ; 70 ml d'eau ; 50 g de beurre (82 % MG minimum) ; 200 ml de crème entière (30 % MG minimum).\nIMBIBAGE : lait concentré sucré probable, crème entière visible, lait à confirmer. Quantités non lisibles. COUCHE BLANCHE ET DÉCOR : préparation blanche visible, composition et quantité à confirmer. Ne pas inventer ni publier les fiches définitives avant validation.",
+  "continuity": "Cuisine Fafa validée : plaque gaz inox exactement 4 feux encastrée à gauche près de la fenêtre, four intégré dessous, espace de préparation en bois clair à droite, crédence marbre clair, forte luminosité naturelle. Mains uniquement, aucun visage ni buste, pas de manches longues, pas de musique. Deux moules aluminium rectangulaires visibles dans la référence ; pour la quantité de pâte indiquée, choisir deux moules adaptés sans supposer un double dosage. Même saladier transparent, fouet, maryse, pichet transparent, fourchette, poêle inox à fond épais pour tout le caramel et spatule. Laisser refroidir génoise et caramel avant assemblage ; pas de cuisson instantanée. Aucun légume ni appareil inutile. Logo officiel fourni à ajouter en haut à gauche, ne pas le générer.",
+  "references": [],
+  "checked": {},
+  "scenes": [
+    {
+      "label": "Accroche",
+      "action": "Part de Trileçe terminée soulevée doucement avec une spatule, mie humide, fine couche blanche et caramel ambré décoré. Aucun texte.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Fiche ingrédients — brouillon",
+      "action": "Fond blanc pur, logo officiel en haut à gauche, photos des ingrédients avec les quantités confirmées de génoise et caramel. Afficher explicitement « imbibage et crème : quantités à confirmer » dans le brouillon uniquement. Ne pas publier cette fiche incomplète.",
+      "duration": 5,
+      "ref": null
+    },
+    {
+      "label": "Séparer les œufs",
+      "action": "Séparer les blancs et jaunes des quatre œufs dans deux récipients, sans coquille dans le saladier.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Monter les blancs",
+      "action": "Fouetter les blancs et incorporer progressivement les 150 g de sucre. Montrer une meringue ferme dans le même saladier, par coupe entre deux états, sans transformation magique.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Incorporer les jaunes",
+      "action": "Ajouter les jaunes réservés et mélanger délicatement à la maryse sans faire retomber la meringue.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Farine et levure",
+      "action": "Tamiser 150 g de farine et un sachet de levure chimique au-dessus du saladier.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Mélange délicat",
+      "action": "Incorporer les poudres à la maryse avec un geste enveloppant. Pâte aérée et homogène.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Remplir les moules",
+      "action": "Répartir la pâte de cette seule préparation dans les deux moules aluminium rectangulaires adaptés.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Cuisson au four",
+      "action": "Avec des protections thermiques, placer les moules dans le four encastré. Coupe temporelle au résultat légèrement doré. Source : 160–180 °C, 20–30 min ; laisser refroidir.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Sucre et eau",
+      "action": "Dans la même poêle inox sur la plaque gaz, verser 200 g de sucre et 70 ml d'eau ; feu doux.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Caramel ambré",
+      "action": "Montrer le sirop puis, après ellipse, le caramel de couleur ambrée. Aucun changement de récipient.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Ajouter le beurre",
+      "action": "Hors du feu, ajouter avec précaution 50 g de beurre 82 % MG minimum et mélanger, mains à distance des projections.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Ajouter la crème",
+      "action": "Hors du feu verser progressivement 200 ml de crème entière tiédie (30 % MG minimum), puis remettre à feu doux. Ellipse vers l'épaississement après 10–15 min.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Refroidir le caramel",
+      "action": "Transvaser le caramel dans un bol adapté à la chaleur. Après refroidissement initial, placer au frais 30 min à 1 h et remuer de temps en temps. Montrer une ellipse, pas un refroidissement instantané.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Imbibage — à confirmer",
+      "action": "Préparer le mélange laitier dans un pichet transparent comme dans les captures. Produits et quantités à confirmer avant génération ; ne pas inventer d'emballage ni de dosage.",
+      "duration": 3,
+      "ref": "0:51–0:53"
+    },
+    {
+      "label": "Piquer la génoise",
+      "action": "Piquer doucement les deux génoises refroidies avec une fourchette.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Verser le mélange laitier",
+      "action": "Verser progressivement le mélange laitier sur les génoises piquées ; absorption réaliste. Quantités à confirmer avant génération.",
+      "duration": 4,
+      "ref": null
+    },
+    {
+      "label": "Couche blanche — à confirmer",
+      "action": "Déposer la préparation blanche observée sur la génoise imbibée. Composition et quantité à confirmer avant génération.",
+      "duration": 3,
+      "ref": "1:39"
+    },
+    {
+      "label": "Lisser la crème",
+      "action": "Étaler la couche blanche uniformément à la spatule sur les deux moules, sans changer de texture.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Napper de caramel",
+      "action": "Verser le caramel refroidi sur la couche blanche, et étaler sans mélanger les couches.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Tracer les lignes",
+      "action": "Tracer de fines lignes blanches parallèles sur le caramel, avec la préparation de décoration à confirmer.",
+      "duration": 2,
+      "ref": null
+    },
+    {
+      "label": "Motif final",
+      "action": "Passer une pointe propre perpendiculairement aux lignes en alternant les sens ; motif marbré naturel semblable au résultat observé.",
+      "duration": 3,
+      "ref": "2:24"
+    },
+    {
+      "label": "Découpe et dégustation",
+      "action": "Après prise au frais, découper une part et la soulever ; montrer les couches et la mie imbibée. Pas de visage.",
+      "duration": 3,
+      "ref": null
+    },
+    {
+      "label": "Fiche recette finale — brouillon",
+      "action": "Fond blanc, logo officiel fourni, étapes courtes : génoise, cuisson 160–180 °C 20–30 min, imbibage, crème, caramel, décor. Indiquer clairement les informations non confirmées dans le brouillon. Ne pas publier avant validation.",
+      "duration": 5,
+      "ref": null
+    }
+  ],
+  "source_note": "Captures fournies par l'utilisatrice. MP4 source non lisible par l'outil d'analyse dans cette session. Découpage proposé, pas une analyse exhaustive de la vidéo. Aucune image ni vidéo du tiers incluse. Quantités imbibage et couche blanche à confirmer.",
+  "status": "brouillon à valider"
+}
