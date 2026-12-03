@@ -24,3 +24,6 @@ python3 montage_fafa.py manifest.json exports/final.mp4
 Source CutForge : https://github.com/indranilbanerjee/cutforge (MIT). Installation et exécution distante à vérifier après contrôle du budget.
 
 La source CutForge est figée au commit `2776442fd048ff65dd5edddc2a620209cdca6ee3` pour éviter les mises à jour imprévues. Le test FFmpeg utilise uniquement des médias synthétiques et vérifie les résolutions, les codecs, la durée et le décodage. Il ne valide pas à lui seul l’installation de CutForge ni la qualité visuelle d’une recette.
+
+## Studio d'inspiration v4 (sans Codespaces)
+Ouvrir https://lesrecettesdefafa-pixel.github.io/Recettes-de-fafa/fafa-cutforge/inspiration.html . Le profil Cuisine virtuelle Fafa est permanent ; les photos personnelles et le logo peuvent être importés, sauvegardés dans le navigateur ou exportés dans un projet JSON privé. Les miniatures de la vidéo tierce ne sont jamais exportées. Les prompts sont copiables plan par plan et exportables. La détection de coupures est approximative ; les gestes et quantités doivent être validés. Les photos de cuisine doivent être jointes manuellement dans Flow ; aucune génération vidéo automatique ni API payante. Le montage des clips originaux reste disponible dans l'interface Codespaces privée.
