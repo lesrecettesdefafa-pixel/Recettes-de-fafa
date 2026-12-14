@@ -1,0 +1,27 @@
+name: Test OpenMontage CPU (Fafa)
+on:
+  push:
+    branches: [test-openmontage]
+    paths:
+      - '.github/workflows/test-openmontage.yml'
+      - 'outils-video/openmontage/installer.sh'
+permissions:
+  contents: read
+jobs:
+  installation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Installer FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg make
+      - name: Test installation et inventaire (sans cles ni generation)
+        run: bash outils-video/openmontage/installer.sh
